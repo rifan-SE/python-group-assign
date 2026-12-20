@@ -4,13 +4,21 @@ Python in Cybersecurity
 About This Project
 
 This repository is our Group 1 assignment looking at how Python is used in Cybersecurity. Because Python is easy to read and comes with powerful libraries, security teams rely on it every day to automate repetitive tasks and spot threats faster.
+
 Inside our project documentation, we cover six main ways Python is applied in the field:
-• Network scanning and monitoring
-• Penetration testing and vulnerability checks
-• Malware analysis
-• Log analysis and threat detection
-• Password and authentication security
-• Security automation and incident response
+
+1• Network scanning and monitoring
+
+2• Penetration testing and vulnerability checks
+
+3• Malware analysis
+
+4• Log analysis and threat detection
+
+5• Password and authentication security
+
+6• Security automation and incident response
+
 
 What's Inside This Repository
 
