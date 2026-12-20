@@ -15,11 +15,15 @@ Inside our project documentation, we cover six main ways Python is applied in th
 What's Inside This Repository
 
 • README.md – A quick overview of our project, what files are included, and who worked on what.
+
 • Python_in_Cybersecurity_Assignment.pdf – Our full write-up explaining Python's role in cybersecurity, useful tools (like Scapy and Nmap), and a simple defensive script example.
+
 • [image_filename].png – A screenshot showing a practical Python cybersecurity project in action.
 
 Group 1 Members & Roles
 
 • Rifan – Group Leader & PDF Documentation
+
 • Nebat – Practical Example Image
+
 • Hikmet – README.md & Repository Overview
